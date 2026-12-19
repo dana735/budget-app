@@ -116,8 +116,8 @@
 
 ```bash
 # 1) 저장소 받기
-git clone https://github.com/dana735/<budget-app>.git
-cd <budget-app>
+git clone https://github.com/dana735/budget-app.git
+cd budget-app
 
 # 2) 사용법 보기
 python -m budget_app --help          # 전체 명령 목록
