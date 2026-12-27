@@ -34,6 +34,8 @@ python --version        # 3.10 이상이면 준비 끝
 | `python -m budget_app export --out all.csv` | 기간 조건이 없으면 `[오류]` + `[힌트]` |
 | `python -m budget_app category remove food` | 사용 중인 카테고리는 삭제가 막힘 |
 | `python -m budget_app backup` | `data/backups/` 에 타임스탬프 zip 백업 |
+| `python -m budget_app category add snack` 다음 `python -m budget_app category remove snack` | 안 쓰는 카테고리는 추가·삭제가 잘 됨 |
+| `data/app.log` 열어 보기 (터미널에 `data/app.log` 입력 → 메모장으로 열림) | `@log_execution` 데코레이터가 남긴 기록: 시작·완료·실패와 걸린 시간(ms). 오류 난 명령은 `WARNING 실패` 로 남음 |
 
 ## 참고
 
