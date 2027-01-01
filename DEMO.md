@@ -63,7 +63,9 @@ python -m budget_app   list    --limit   10
 | 6 | `python -m budget_app budget set --month 2024-01 --amount 200000` 다음 `python -m budget_app summary --month 2024-01` | 총 수입·총 지출·잔액·지출 TOP + 예산 사용률과 **초과 경고** | 2장 ④⑤ |
 | 7 | `python -m budget_app update --id 1 --memo "저녁"` 다음 `python -m budget_app delete --id 99` | 수정 이전/이후 비교, 없는 id 는 `[오류] 없는 데이터입니다` + 종료 코드 3 | 2장 ⑦⑧ |
 
-**CRUD 로 보면**: 만들기(Create) `add`·`import` / 읽기(Read) `list`·`search`·`summary` / 고치기(Update) `update` / 지우기(Delete) `delete`
+**CRUD 로 보면**: 만들기(Create) `add`·`import` / 읽기(Read) `list`·`search`·`summary`'export' / 고치기(Update) `update` / 지우기(Delete) `delete`
+
+i와 e  장부 (transaction.jsonl) 바뀌냐 기준 기록 생김 , 복사 장부 그대로
 
 ## 더 해 볼 것
 
@@ -97,6 +99,9 @@ python -m budget_app   list    --limit   10
 `decorators.py` 의 `@handle_errors` 데코레이터가 프로그램 전체를 감싸고 있다가, 어디서 오류가 나든 이 두 줄로 바꿔 줍니다.
 
 **실행 기록 (`data/app.log`)**
+
+> 🏭 `decorators.py`에서 만들고 → 🏷️ `cli.py`에서 `@log_execution` 붙이고 → 📼 `app.log`에 흔적이 남는다
+스티커 공장-> 붙이는-> 흔적 블박
 
 ```text
 2026-12-27 22:58:05,055 INFO 시작 cmd_category
