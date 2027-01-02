@@ -57,13 +57,13 @@ python -m budget_app   list    --limit   10
 | --- | --- | --- | --- |
 | 1 | `python -m budget_app --help` | 전체 명령 목록 (모든 명령에 `-help` 사용 가능) | 1. 실행 방법 |
 | 2 | `python -m budget_app add` | 질문에 하나씩 대답 → `[저장 완료] id=TX-000001`. 틀린 값을 넣으면 `[오류]`·`[힌트]` 를 보여 주고 다시 물어봄 | 2장 ① |
-| 3 | `python -m budget_app import --from sample_import.csv` | 연습 거래 가져오기 → `imported=5, skipped=2` 와 건너뛴 줄의 이유 | 2장 ⑨ |
+| 3 | `python -m budget_app import --from sample_import.csv` | 연습 거래 가져오기 → `imported=5, skipped=2` 와 건너뛴 줄의 이유 (7번째 `hobby` = 카테고리 없음 → `category add hobby` 후 다시 import, 8번째 `2024-13-01` = 없는 날짜) | 2장 ⑨ |
 | 4 | `python -m budget_app list --limit 3` | 최신순으로 정렬된 거래 표 | 2장 ② |
 | 5 | `python -m budget_app search --category food` | 조건에 맞는 거래만 최신순으로 | 2장 ③ |
 | 6 | `python -m budget_app budget set --month 2024-01 --amount 200000` 다음 `python -m budget_app summary --month 2024-01` | 총 수입·총 지출·잔액·지출 TOP + 예산 사용률과 **초과 경고** | 2장 ④⑤ |
 | 7 | `python -m budget_app update --id 1 --memo "저녁"` 다음 `python -m budget_app delete --id 99` | 수정 이전/이후 비교, 없는 id 는 `[오류] 없는 데이터입니다` + 종료 코드 3 | 2장 ⑦⑧ |
 
-**CRUD 로 보면**: 만들기(Create) `add`·`import` / 읽기(Read) `list`·`search`·`summary`'export' / 고치기(Update) `update` / 지우기(Delete) `delete`
+**CRUD 로 보면**: 만들기(Create) `add`·`import` / 읽기(Read) `list`·`search`·`summary`·'export' / 고치기(Update) `update` / 지우기(Delete) `delete`
 
 i와 e  장부 (transaction.jsonl) 바뀌냐 기준 기록 생김 , 복사 장부 그대로
 
